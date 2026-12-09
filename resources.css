@@ -1,70 +1,54 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+﻿@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-
 body{
     width: 100%;
     min-height: 100%;
     font-family: "Inter", sans-serif;
 }
-
 .container{
     width: 100%;
     display: flex;
 }
-
 .aside{
     width: 25%;
     background-color: hsl(218, 58%, 15%);
     min-height: 100vh;
     height: auto;
 }
-
 .studymate-logo{
     width: 200px;
 }
-
 .studymate{
     display: none;
 }
-
 .upper-nav, .lower-nav{
     display: flex;
     flex-direction: column;
     gap: 15px;
     padding-left: 20px;
 }
-
-.dashboard, .subject, .study-planner, .practice-questions, .progress, .resources, .profile, .settings, .logout{
-    display: flex;
-    align-items: center;
-}
-
 .resources{
     background-color: hsl(217, 89%, 51%);
     margin-right: 10px;
     border-radius: 7px;
 }
-
 .upper-nav h4 > a, .lower-nav h4 > a{
     padding-left: 10px;
     text-decoration: none;
     color: hsl(215, 25%, 80%);
 }
-
 .aside nav img{
     width: 30px;
     height: 30px;
     object-fit: cover;
 }
-
 .lower-nav{
     padding-top: 120px;
 }
-
 .right-side{
     padding-top: 10px;
     padding-left: 20px;
@@ -72,14 +56,12 @@ body{
     width: 75%;
     min-height: 100%;
 }
-
 header{
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding-bottom: 20px;
 }
-
 .search{
     display: flex;
     align-items: center;
@@ -89,11 +71,9 @@ header{
     gap: 10px;
     padding-left: 10px;
 }
-
 .search img, .notification-bell, .user-profile img{
     width: 50px;
 }
-
 .search input{
     width: 100%;
     height: 50px;
@@ -101,30 +81,24 @@ header{
     border: none;
     color: hsl(215, 20%, 65%);border-radius: 7px;
 }
-
 .user-profile{
     display: flex;
     align-items: center;
     gap: 10px;
 }
-
 .top{
     display: flex;
     align-items: center;
 }
-
 .top img{
     width: 100px;
 }
-
 .top-text h1{
     color: hsl(224, 64%, 22%);
 }
-
 .top-text h5{
     color: hsl(215, 25%, 45%);
 }
-
 .grid-container{
     margin-top: 30px;
     display: grid;
@@ -132,7 +106,6 @@ header{
     gap: 15px;
     width: 100%;
 }
-
 .bio, .chem, .maths, .phy, .eng, .gen{
     display: flex;
     flex-direction: column;
@@ -143,19 +116,15 @@ header{
     box-shadow: 0px 4px 12px rgba(15, 23, 42, 0.03);
     gap: 3px;
 }
-
 .img1{
     width: 100px;
 }
-
 .img2{
     width: 20px;
 }
-
 .img3{
     width: 70px;
 }
-
 .resource-download{
     border: none;
     background-color: hsl(212, 100%, 94%);
@@ -169,13 +138,11 @@ header{
     color: hsl(224, 64%, 22%);
     text-decoration: none;
 }
-
 .menu-container{
     display: flex;
     align-items: center;
     gap: 5px;
 }
-
 h6 > .menu-dot{
     display: inline-block;
     width: 4px;
@@ -184,52 +151,41 @@ h6 > .menu-dot{
     background-color: hsl(215, 20%, 60%);
     margin-bottom: 2px;
 }
-
 h6 > span{
     color: hsl(215, 20%, 60%);
 }
-
 .resource-download:hover{
     cursor: pointer;
 }
-
-
 .studymate-logo {
     max-width: 100%;
 }
-
 .upper-nav,
 .lower-nav {
     padding-right: 10px;
 }
-
 .lower-nav {
     margin-top: auto;
     padding-top: 24px;
 }
-
 .right-side {
     flex: 1;
     width: auto;
     min-width: 0;
 }
-
 .search {
     flex: 1;
     width: auto;
     min-width: 0;
 }
-
 .search input {
     flex: 1;
     width: 100%;
     min-width: 0;
 }
-
 .search:focus-within {
     box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
 }
-
 .grid-container > div:hover,
 .subjects > div:hover,
 .study-plan:hover,
@@ -239,59 +195,45 @@ h6 > span{
 .progress-tracks > div:hover {
     box-shadow: 0 8px 20px rgba(15, 23, 49, 0.12);
 }
-
 button:hover {
     box-shadow: 0 4px 10px rgba(15, 23, 49, 0.14);
 }
-
-
-
 tbody tr:hover {
     background-color: hsl(214, 100%, 97%);
 }
-
 @media (max-width: 700px) {
     .right-side > header + .top {
         margin-top: 0;
     }
-
     .top-text h1 {
         font-size: 18px;
     }
-
     .right-side .grid-container {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 12px;
         margin-top: 14px;
         padding-top: 0;
     }
-
     .grid-container > div {
         min-width: 0;
     }
-
     .grid-container > div img {
         width: 42px;
     }
-
     body {
         min-height: 100vh;
         background: hsl(210, 40%, 98%);
     }
-
     .container {
         flex-direction: column;
         min-height: 100vh;
     }
-
     .aside {
         display: contents;
     }
-
     .studymate-logo {
         display: none;
     }
-
     .upper-nav {
         position: fixed;
         right: 0;
@@ -303,7 +245,6 @@ tbody tr:hover {
         background: hsl(0, 0%, 100%);
         box-shadow: 0 -4px 16px rgba(15, 23, 49, 0.08);
     }
-
     .upper-nav > div {
         display: none;
         min-width: 0;
@@ -313,7 +254,6 @@ tbody tr:hover {
         background: transparent;
         transform: none;
     }
-
     .upper-nav > .dashboard,
     .upper-nav > .subject,
     .upper-nav > .study-planner,
@@ -324,14 +264,12 @@ tbody tr:hover {
         align-items: center;
         justify-content: center;
     }
-
     .aside nav img {
         flex: none;
         width: 22px;
         height: 22px;
         object-fit: contain;
     }
-
     .upper-nav h4 {
         max-width: 100%;
         font-size: 9px;
@@ -339,7 +277,6 @@ tbody tr:hover {
         line-height: 1.2;
         text-align: center;
     }
-
     .upper-nav h4 > a {
         display: block;
         overflow: hidden;
@@ -349,7 +286,6 @@ tbody tr:hover {
         text-overflow: ellipsis;
         white-space: nowrap;
     }
-
     .upper-nav > .dashboard h4 > a,
     .upper-nav > .subject h4 > a,
     .upper-nav > .study-planner h4 > a,
@@ -357,7 +293,6 @@ tbody tr:hover {
     .upper-nav > .profile h4 > a {
         font-size: 0;
     }
-
     .upper-nav > .dashboard h4 > a::after,
     .upper-nav > .subject h4 > a::after,
     .upper-nav > .study-planner h4 > a::after,
@@ -365,36 +300,25 @@ tbody tr:hover {
     .upper-nav > .profile h4 > a::after {
         font-size: 9px;
     }
-
     .upper-nav > .dashboard h4 > a::after {
         content: "Home";
     }
-
     .upper-nav > .subject h4 > a::after {
         content: "Subjects";
     }
-
-    .upper-nav > .study-planner h4 > a::after {
-        content: "Planner";
-    }
-
     .upper-nav > .resources h4 > a::after {
         content: "Notes";
     }
-
     .upper-nav > .profile h4 > a::after {
         content: "More";
     }
-
     .lower-nav {
         display: none;
     }
-
     .right-side {
         width: 100%;
         padding: 0 16px 100px;
     }
-
     header {
         display: flex;
         align-items: center;
@@ -404,14 +328,12 @@ tbody tr:hover {
         padding: 12px 16px;
         background: hsl(218, 58%, 15%);
     }
-
     .studymate {
         display: block;
         color: hsl(0, 0%, 100%);
         font-size: 20px;
         font-weight: 700;
     }
-
     header::before {
         flex: none;
         width: 32px;
@@ -420,24 +342,20 @@ tbody tr:hover {
         background: hsl(0, 0%, 100%) url("./Images/StudyMate Education Icon.png") center / contain no-repeat;
         content: "";
     }
-
     header::after {
         color: hsl(0, 0%, 100%);
         content: attr(data-mobile-title);
         font-size: 16px;
         font-weight: 600;
     }
-
     header .search,
     header > .notification-bell,
     header > .user-profile {
         display: none;
     }
-
     .top {
         display: none;
     }
-
     button:hover,
     .grid-container > div:hover,
     .subjects > div:hover,
@@ -445,48 +363,35 @@ tbody tr:hover {
     .progress2:hover,
     .question-container:hover,
     .bottom-sect:hover,
-    .progress-tracks > div:hover {
-        transform: none;
-        box-shadow: none;
-    }
-
     .search {
         display: none;
     }
-
     .right-side > header > .user-profile,
     .right-side > header > .notification-bell {
         display: none;
     }
-
 }
-
 @keyframes page-enter {
     from {
         opacity: 0;
         transform: translateY(12px);
     }
-
     to {
         opacity: 1;
         transform: translateY(0);
     }
 }
-
 .container {
     animation: page-enter 420ms ease-out both;
 }
-
 a,
 button {
     transition: color 180ms ease, background-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
 }
-
 a:hover,
 button:hover {
     transform: translateY(-2px);
 }
-
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
@@ -497,43 +402,36 @@ button:hover {
         transition-duration: 0.01ms !important;
     }
 }
-
 @media (prefers-reduced-motion: reduce) {
     .upper-nav > div:hover,
     .lower-nav > div:hover {
         transform: none;
     }
-
     *,
     *::before,
     *::after {
         scroll-behavior: auto !important;
     }
-
 }
 @media (min-width: 701px) and (max-width: 1000px) {
     .aside {
         flex: 0 0 220px;
         width: 220px;
     }
-
     .right-side {
         padding-right: 16px;
         padding-left: 16px;
     }
-
     .grid-container {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
-
 @media (max-width: 700px) {
     .upper-nav {
         z-index: 10;
         grid-template-columns: repeat(6, minmax(0, 1fr));
         padding: 8px 4px calc(8px + env(safe-area-inset-bottom));
     }
-
     .upper-nav > .practice-questions,
     .upper-nav > .progress {
         display: flex;
@@ -541,37 +439,29 @@ button:hover {
         align-items: center;
         justify-content: center;
     }
-
     .upper-nav > .resources {
         display: none;
     }
-
     .upper-nav > .practice-questions h4 > a,
     .upper-nav > .progress h4 > a {
         font-size: 0;
     }
-
     .upper-nav > .practice-questions h4 > a::after,
     .upper-nav > .progress h4 > a::after {
         font-size: 9px;
     }
-
     .upper-nav > .practice-questions h4 > a::after {
         content: "Practice";
     }
-
     .upper-nav > .progress h4 > a::after {
         content: "Progress";
     }
-
     .right-side {
         padding-bottom: 112px;
     }
-
     header {
         flex-wrap: wrap;
     }
-
     header .search {
         display: flex;
         order: 2;
@@ -581,32 +471,27 @@ button:hover {
         margin-top: 4px;
         background: hsl(0, 0%, 100%);
     }
-
     header .search img {
         flex: none;
         width: 24px;
         height: 24px;
         object-fit: contain;
     }
-
     header .search input {
         height: 42px;
         background: hsl(0, 0%, 100%);
     }
-
     .top {
         display: flex;
         gap: 10px;
         margin-bottom: 12px;
     }
-
     .top img {
         flex: none;
         width: clamp(56px, 18vw, 84px);
         height: auto;
         object-fit: contain;
     }
-
     .top-text h1,
     .top-text h5 {
         overflow-wrap: anywhere;

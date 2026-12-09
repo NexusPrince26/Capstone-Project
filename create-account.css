@@ -1,11 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
-
+﻿@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
-
 body {
     min-height: 100vh;
     padding: 32px 20px;
@@ -13,7 +11,6 @@ body {
     color: hsl(218, 54%, 20%);
     font-family: "Inter", sans-serif;
 }
-
 .destination {
     width: min(100%, 760px);
     margin: 0 auto;
@@ -24,21 +21,17 @@ body {
     box-shadow: 0 16px 48px hsla(226, 53%, 13%, 0.08);
     animation: page-enter 420ms ease-out both;
 }
-
 .destination h1 {
     color: hsl(218, 54%, 20%);
     margin-bottom: 10px;
 }
-
 .destination p {
     color: hsl(215, 21%, 41%);
     line-height: 1.65;
 }
-
 .destination a {
     color: hsl(0, 0%, 100%);
 }
-
 .destination .action-link {
     display: inline-flex;
     min-height: 44px;
@@ -50,18 +43,15 @@ body {
     text-decoration: none;
     cursor: pointer;
 }
-
 .destination .secondary {
     background: hsl(220, 100%, 96%);
     color: hsl(224, 76%, 48%);
 }
-
 @keyframes page-enter {
     from {
         opacity: 0;
         transform: translateY(12px);
     }
-
     to {
         opacity: 1;
         transform: translateY(0);
@@ -71,17 +61,14 @@ body {
     body {
         padding: 20px 14px;
     }
-
     .destination {
         padding: 24px 18px;
         border-radius: 14px;
     }
-
     .destination h1 {
         font-size: clamp(1.5rem, 7vw, 2rem);
         overflow-wrap: anywhere;
     }
-
     .destination .action-link,
     .destination button {
         width: 100%;
