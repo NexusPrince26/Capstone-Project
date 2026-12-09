@@ -15,21 +15,25 @@
         </div>
         <main class="text">
             <h1>Welcome Back!</h1>
-            <h5>Log in to continue your learning journey</h5>
-            <div class="inputs">
-                <div class="username">
-                    <img src="./Images/person_48dp_173660_FILL0_wght400_GRAD0_opsz48.png" alt="A User-Icon">
-                    <input type="email" placeholder="Email or Username">
+            <p class="login-subtitle">Log in to continue your learning journey</p>
+            <form class="login-form" action="./dashboard.html" method="get">
+                <div class="inputs">
+                    <div class="username">
+                        <img src="./Images/person_48dp_173660_FILL0_wght400_GRAD0_opsz48.png" alt="">
+                        <label class="field-label" for="email">Email or Username</label>
+                        <input id="email" name="email" type="email" placeholder="Email or Username" required>
+                    </div>
+                    <div class="password">
+                        <img src="./Images/lock_48dp_173660_FILL0_wght400_GRAD0_opsz48.png" alt="">
+                        <label class="field-label" for="password">Password</label>
+                        <input id="password" name="password" type="password" placeholder="Password" required>
+                    </div>
                 </div>
-                <div class="password">
-                    <img src="./Images/lock_48dp_173660_FILL0_wght400_GRAD0_opsz48.png" alt="A Lock Icon">
-                    <input type="password" placeholder="Password">
-                </div>
-            </div>
-            <div class="log-in">
-                <a class="login-button" href="./dashboard.html">Log In</a>
+                <div class="log-in">
+                <button class="login-button" type="submit">Log In</button>
                 <span class="forgot-password"><a href="./forgot-password.html">Forgot password?</a></span>
-            </div>
+                </div>
+            </form>
             <div class="create">
                 <div class="divider">
                     <span>or</span>

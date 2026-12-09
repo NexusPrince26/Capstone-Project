@@ -432,9 +432,11 @@ button:hover {
         right: 0;
         bottom: 0;
         left: 0;
+        z-index: 10;
         display: grid;
-        grid-template-columns: repeat(5, minmax(0, 1fr));
+        grid-template-columns: repeat(6, minmax(0, 1fr));
         gap: 0;
+        padding: 8px 4px calc(8px + env(safe-area-inset-bottom));
         background: hsl(0, 0%, 100%);
         box-shadow: 0 -4px 16px rgba(15, 23, 49, 0.08);
     }
@@ -452,6 +454,8 @@ button:hover {
     .upper-nav > .dashboard,
     .upper-nav > .subject,
     .upper-nav > .study-planner,
+    .upper-nav > .practice-questions,
+    .upper-nav > .progress,
     .upper-nav > .resources,
     .upper-nav > .profile {
         display: flex;
@@ -521,22 +525,39 @@ button:hover {
         content: "More";
     }
 
-    .upper-nav a[aria-current="page"] {
-        color: hsl(217, 89%, 51%);
-        font-weight: 700;
+    .upper-nav > .resources {
+        display: none;
+    }
+
+    .upper-nav > .practice-questions h4 > a,
+    .upper-nav > .progress h4 > a {
+        font-size: 0;
+    }
+
+    .upper-nav > .practice-questions h4 > a::after,
+    .upper-nav > .progress h4 > a::after {
+        font-size: 9px;
+    }
+
+    .upper-nav > .practice-questions h4 > a::after {
+        content: "Practice";
+    }
+
+    .upper-nav > .progress h4 > a::after {
+        content: "Progress";
     }
 
     .lower-nav {
         display: none;
     }
-
     .right-side {
         width: 100%;
-        padding: 0 16px 100px;
+        padding: 0 16px 112px;
     }
 
     header {
         display: flex;
+        flex-wrap: wrap;
         align-items: center;
         gap: 10px;
         min-height: 64px;
@@ -575,7 +596,21 @@ button:hover {
     }
 
     .top {
-        display: none;
+        display: flex;
+        gap: 10px;
+        margin-bottom: 12px;
+    }
+
+    .top img {
+        flex: none;
+        width: clamp(56px, 18vw, 84px);
+        height: auto;
+        object-fit: contain;
+    }
+
+    .top-text h1,
+    .top-text h5 {
+        overflow-wrap: anywhere;
     }
 
     button:hover,
@@ -599,6 +634,45 @@ button:hover {
         display: none;
     }
 
+    header .search {
+        display: flex;
+        order: 2;
+        flex: 1 0 100%;
+        width: 100%;
+        min-height: 42px;
+        margin-top: 4px;
+        background: hsl(0, 0%, 100%);
+    }
+
+    header .search img {
+        flex: none;
+        width: 24px;
+        height: 24px;
+        object-fit: contain;
+    }
+
+    header .search input {
+        height: 42px;
+        background: hsl(0, 0%, 100%);
+    }
+
+}
+
+@media (min-width: 701px) and (max-width: 1000px) {
+    .aside {
+        flex: 0 0 220px;
+        width: 220px;
+    }
+
+    .right-side {
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+
+    .question-container {
+        padding-right: 28px;
+        padding-left: 28px;
+    }
 }
 
 @keyframes page-enter {
