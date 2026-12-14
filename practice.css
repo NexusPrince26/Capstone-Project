@@ -1,1 +1,536 @@
-﻿
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    background: #fff;
+    color: hsl(224, 64%, 22%);
+    font-family: "Inter", sans-serif;
+}
+
+.container {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.aside {
+    display: flex;
+    flex: 0 0 25%;
+    flex-direction: column;
+    min-height: 100vh;
+    background: hsl(218, 58%, 15%);
+}
+
+.studymate-logo {
+    width: 230px;
+    max-width: 100%;
+    margin-bottom: 20px;
+}
+
+.upper-nav,
+.lower-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 0 10px 0 18px;
+}
+
+.lower-nav {
+    margin-top: auto;
+    padding-top: 24px;
+    padding-bottom: 24px;
+}
+
+.upper-nav > div,
+.lower-nav > div {
+    display: flex;
+    align-items: center;
+    min-height: 42px;
+    padding: 5px 8px;
+    border-radius: 8px;
+}
+
+.practice-questions {
+    background: hsl(217, 89%, 51%);
+}
+
+.aside nav img {
+    flex: none;
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.upper-nav h4 > a,
+.lower-nav h4 > a {
+    display: block;
+    padding-left: 10px;
+    color: hsl(215, 25%, 80%);
+    font-size: 15px;
+    font-weight: 650;
+    text-decoration: none;
+}
+
+.upper-nav a:hover,
+.lower-nav a:hover {
+    color: #fff;
+}
+
+.right-side {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+    padding: 10px 24px 40px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding-bottom: 24px;
+}
+
+.search {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    min-width: 0;
+    width: 70%;
+    gap: 10px;
+    padding-left: 10px;
+    border-radius: 8px;
+    background: hsl(214, 100%, 97%);
+}
+
+.search:focus-within {
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+.search img,
+.notification-bell,
+.user-profile img {
+    flex: none;
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.search input {
+    flex: 1;
+    min-width: 0;
+    height: 50px;
+    border: 0;
+    border-radius: 8px;
+    outline: none;
+    background: hsl(214, 100%, 97%);
+    color: hsl(215, 20%, 35%);
+    font: inherit;
+}
+
+.search input:focus-visible {
+    outline: 2px solid hsl(217, 89%, 51%);
+    outline-offset: -3px;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+}
+
+.studymate {
+    display: none;
+}
+
+.top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 32px;
+}
+
+.top > img {
+    flex: none;
+    width: 94px;
+    height: 94px;
+    object-fit: contain;
+}
+
+.top-text h1 {
+    color: hsl(224, 64%, 22%);
+    font-size: clamp(26px, 3vw, 38px);
+}
+
+.top-text h5 {
+    margin-top: 4px;
+    color: hsl(215, 25%, 45%);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 14px;
+}
+
+.section-heading h2 {
+    color: hsl(224, 64%, 22%);
+    font-size: 22px;
+}
+
+.section-heading p {
+    margin-top: 6px;
+    color: hsl(215, 25%, 45%);
+    font-size: 14px;
+}
+
+.subject-count {
+    flex: none;
+    padding: 7px 12px;
+    border-radius: 999px;
+    background: hsl(210, 100%, 96%);
+    color: hsl(217, 90%, 45%);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.subject-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.subject-card {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    min-height: 72px;
+    gap: 8px;
+    padding: 10px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.subject-card:hover {
+    transform: translateY(-2px);
+    border-color: currentColor;
+    box-shadow: 0 6px 16px rgba(15, 23, 49, 0.1);
+}
+
+.subject-card:focus-visible {
+    outline: 3px solid hsl(217, 89%, 65%);
+    outline-offset: 3px;
+}
+
+.subject-card > img {
+    flex: none;
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+
+.subject-info {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    gap: 5px;
+}
+
+.subject-name {
+    overflow-wrap: anywhere;
+    color: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.card-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    color: inherit;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.maths {
+    background: hsl(210, 100%, 96%);
+    color: hsl(217, 90%, 45%);
+}
+
+.bio {
+    background: hsl(120, 70%, 95%);
+    color: hsl(145, 80%, 35%);
+}
+
+.chem {
+    background: hsl(350, 100%, 96%);
+    color: hsl(354, 85%, 45%);
+}
+
+.phy {
+    background: hsl(270, 80%, 96%);
+    color: hsl(271, 76%, 42%);
+}
+
+.eng {
+    background: hsl(40, 100%, 95%);
+    color: hsl(29, 93%, 42%);
+}
+
+@media (min-width: 701px) and (max-width: 1000px) {
+    .aside {
+        flex-basis: 220px;
+    }
+
+    .right-side {
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+
+    .subject-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    body {
+        background: hsl(210, 40%, 98%);
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .aside {
+        display: contents;
+        min-height: 0;
+    }
+
+    .studymate-logo {
+        display: none;
+    }
+
+    .upper-nav {
+        position: fixed;
+        z-index: 10;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 0;
+        padding: 8px 4px calc(8px + env(safe-area-inset-bottom));
+        background: #fff;
+        box-shadow: 0 -4px 16px rgba(15, 23, 49, 0.08);
+    }
+
+    .upper-nav > div {
+        display: none;
+        min-width: 0;
+        min-height: 0;
+        margin: 0;
+        padding: 4px 0;
+        background: transparent;
+    }
+
+    .upper-nav > .dashboard,
+    .upper-nav > .subject,
+    .upper-nav > .study-planner,
+    .upper-nav > .practice-questions,
+    .upper-nav > .profile {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .upper-nav > .practice-questions {
+        margin-right: 0;
+        border-radius: 8px;
+        background: hsl(210, 100%, 97%);
+    }
+
+    .upper-nav > .resources,
+    .upper-nav > .progress {
+        display: none;
+    }
+
+    .aside nav img {
+        width: 22px;
+        height: 22px;
+    }
+
+    .upper-nav h4 {
+        max-width: 100%;
+        font-size: 9px;
+        line-height: 1.2;
+        text-align: center;
+    }
+
+    .upper-nav h4 > a {
+        overflow: hidden;
+        max-width: 100%;
+        padding: 4px 1px 0;
+        color: hsl(215, 20%, 55%);
+        font-size: 9px;
+        font-weight: 500;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .upper-nav > .practice-questions h4 > a {
+        color: hsl(217, 89%, 51%);
+        font-weight: 700;
+    }
+
+    .upper-nav > .dashboard h4 > a,
+    .upper-nav > .subject h4 > a,
+    .upper-nav > .study-planner h4 > a,
+    .upper-nav > .practice-questions h4 > a,
+    .upper-nav > .profile h4 > a {
+        font-size: 0;
+    }
+
+    .upper-nav > .dashboard h4 > a::after,
+    .upper-nav > .subject h4 > a::after,
+    .upper-nav > .study-planner h4 > a::after,
+    .upper-nav > .practice-questions h4 > a::after,
+    .upper-nav > .profile h4 > a::after {
+        font-size: 9px;
+    }
+
+    .upper-nav > .dashboard h4 > a::after { content: "Home"; }
+    .upper-nav > .subject h4 > a::after { content: "Subjects"; }
+    .upper-nav > .study-planner h4 > a::after { content: "Planner"; }
+    .upper-nav > .practice-questions h4 > a::after { content: "Practice"; }
+    .upper-nav > .profile h4 > a::after { content: "More"; }
+
+    .lower-nav {
+        display: none;
+    }
+
+    .right-side {
+        width: 100%;
+        padding: 0 16px 112px;
+    }
+
+    header {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 10px;
+        min-height: 64px;
+        margin: 0 -16px 18px;
+        padding: 12px 16px;
+        background: hsl(218, 58%, 15%);
+    }
+
+    .studymate {
+        display: block;
+        color: #fff;
+        font-size: 20px;
+        font-weight: 700;
+    }
+
+    header::before {
+        flex: none;
+        width: 32px;
+        height: 32px;
+        border-radius: 8px;
+        background: #fff url("./Images/StudyMate Education Icon.png") center / contain no-repeat;
+        content: "";
+    }
+
+    header .search {
+        order: 2;
+        flex: 1 0 100%;
+        width: 100%;
+        min-height: 42px;
+        margin-top: 4px;
+        background: #fff;
+    }
+
+    .search img {
+        width: 24px;
+        height: 24px;
+    }
+
+    .search input {
+        height: 42px;
+        background: #fff;
+    }
+
+    header > .notification-bell,
+    header > .user-profile {
+        display: none;
+    }
+
+    .top {
+        gap: 10px;
+        margin-bottom: 24px;
+    }
+
+    .top > img {
+        width: 64px;
+        height: 64px;
+    }
+
+    .top-text h1 {
+        font-size: 21px;
+    }
+
+    .top-text h5 {
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+    .section-heading h2 {
+        font-size: 20px;
+    }
+
+    .subject-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .subject-card {
+        min-height: 70px;
+        gap: 6px;
+        padding: 8px;
+    }
+
+    .subject-card > img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .subject-name {
+        font-size: 12px;
+    }
+
+    .card-action {
+        font-size: 10px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}

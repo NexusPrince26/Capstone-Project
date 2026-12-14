@@ -19,35 +19,6 @@ body{
     min-height: 100vh;
     height: auto;
 }
-.studymate-logo {
-    max-width: 100%;
-}
-.upper-nav,
-.lower-nav {
-    padding-right: 10px;
-}
-.lower-nav {
-    margin-top: auto;
-    padding-top: 24px;
-}
-.right-side {
-    flex: 1;
-    width: auto;
-    min-width: 0;
-}
-.search {
-    flex: 1;
-    width: auto;
-    min-width: 0;
-}
-.search input {
-    flex: 1;
-    width: 100%;
-    min-width: 0;
-}
-.search:focus-within {
-    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
-}
 .studymate{
     display: none;
 }
@@ -137,23 +108,9 @@ header{
     border-radius: 12px;
     box-shadow: 0px 4px 16px rgba(15, 23, 49, 0.09);
 }
-.question-1{
-    padding-bottom: 20px;
-}
-.question-1 > ol > li > h3{
-    color: hsl(224, 64%, 22%);
-}
-ol li::marker{
-    color: hsl(224, 64%, 22%);
-    font-weight: bolder;
-}
 .options{
     border: 0;
     padding-left: 20px;
-}
-.options legend{
-    margin-bottom: 12px;
-    color: hsl(215, 25%, 45%);
 }
 .options ul{
     list-style: none;
@@ -164,6 +121,8 @@ ol li::marker{
 .options ul li{
     display: flex;
     align-items: center;
+    width: 100%;
+    min-height: 44px;
     color: hsl(215, 25%, 45%);
     gap: 10px;
 }
@@ -176,8 +135,14 @@ ol li::marker{
 .options label{
     display: flex;
     align-items: center;
+    width: 100%;
+    min-height: 44px;
     gap: 10px;
     cursor: pointer;
+}
+.options label:focus-within{
+    outline: 2px solid hsl(221, 83%, 53%);
+    outline-offset: 2px;
 }
 .bottom-sect{
     display: flex;
@@ -265,13 +230,8 @@ ol li::marker{
 .search:focus-within {
     box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
 }
-.grid-container > div:hover,
-.subjects > div:hover,
-.study-plan:hover,
-.progress2:hover,
 .question-container:hover,
-.bottom-sect:hover,
-.progress-tracks > div:hover {
+.bottom-sect:hover {
     box-shadow: 0 8px 20px rgba(15, 23, 49, 0.12);
 }
 button:hover {
@@ -295,9 +255,6 @@ button:hover {
         margin-top: 0;
         padding: 16px;
     }
-    .question-1 h3 {
-        font-size: 15px;
-    }
     .options {
         padding-left: 0;
     }
@@ -305,10 +262,13 @@ button:hover {
         gap: 10px;
     }
     .options ul li {
-        padding: 10px;
+        padding: 0;
         border: 1px solid hsl(214, 30%, 92%);
         border-radius: 8px;
         background: hsl(0, 0%, 100%);
+    }
+    .options label {
+        padding: 10px;
     }
     .options input:checked {
         outline: 2px solid hsl(217, 89%, 51%);
@@ -499,16 +459,6 @@ button:hover {
     .top-text h1,
     .top-text h5 {
         overflow-wrap: anywhere;
-    }
-    button:hover,
-    .grid-container > div:hover,
-    .subjects > div:hover,
-    .study-plan:hover,
-    .progress2:hover,
-    .question-container:hover,
-    .bottom-sect:hover,
-    .search {
-        display: none;
     }
     .right-side > header > .user-profile,
     .right-side > header > .notification-bell {

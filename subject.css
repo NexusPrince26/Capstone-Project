@@ -6,12 +6,10 @@
 }
 body{
     width: 100%;
-    min-height: 100%;
     font-family: "Inter", sans-serif;
 }
 .container{
     width: 100%;
-    min-height: 100vh;
     display: flex;
 }
 .aside{
@@ -21,7 +19,7 @@ body{
     height: auto;
 }
 .studymate-logo{
-    width: 200px;
+    width: 100%;
 }
 .studymate{
     display: none;
@@ -31,6 +29,10 @@ body{
     flex-direction: column;
     gap: 15px;
     padding-left: 20px;
+}
+.dashboard, .subject, .study-planner, .practice-questions, .progress, .resources, .profile, .settings, .logout{
+    display: flex;
+    align-items: center;
 }
 .subject{
     background-color: hsl(217, 89%, 51%);
@@ -54,10 +56,7 @@ body{
     padding-top: 10px;
     padding-left: 20px;
     padding-right: 20px;
-    padding-bottom: 20px;
     width: 75%;
-    min-height: 100%;
-    height: auto;
 }
 header{
     display: flex;
@@ -203,16 +202,8 @@ header{
     box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
 }
 .grid-container > div:hover,
-.subjects > div:hover,
-.study-plan:hover,
-.progress2:hover,
-.question-container:hover,
-.bottom-sect:hover,
-.progress-tracks > div:hover {
+.subjects > div:hover {
     box-shadow: 0 8px 20px rgba(15, 23, 49, 0.12);
-}
-button:hover {
-    box-shadow: 0 4px 10px rgba(15, 23, 49, 0.14);
 }
 @media (max-width: 700px) {
     .right-side > header + .subjects {
@@ -397,12 +388,10 @@ button:hover {
 .container {
     animation: page-enter 420ms ease-out both;
 }
-a,
-button {
+a {
     transition: color 180ms ease, background-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
 }
-a:hover,
-button:hover {
+a:hover {
     transform: translateY(-2px);
 }
 @media (prefers-reduced-motion: reduce) {

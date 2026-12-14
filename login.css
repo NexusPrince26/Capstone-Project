@@ -121,9 +121,6 @@ button {
 .create {
     width: min(100%, 360px);
 }
-h6 {
-    text-align: center;
-}
 .create-account-button {
     display: flex;
     align-items: center;

@@ -69,8 +69,7 @@ body {
         font-size: clamp(1.5rem, 7vw, 2rem);
         overflow-wrap: anywhere;
     }
-    .destination .action-link,
-    .destination button {
+    .destination .action-link {
         width: 100%;
         margin-right: 0;
         text-align: center;

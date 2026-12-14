@@ -1,0 +1,693 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    background: #fff;
+    color: hsl(224, 64%, 22%);
+    font-family: "Inter", sans-serif;
+}
+
+.container {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.aside {
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex: 0 0 clamp(230px, 25vw, 400px);
+    flex-direction: column;
+    align-self: flex-start;
+    width: auto;
+    height: 100vh;
+    min-height: 100vh;
+    overflow-y: auto;
+    background: hsl(218, 58%, 15%);
+}
+
+.studymate-logo {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 20px;
+    object-fit: contain;
+    object-position: left center;
+}
+
+.upper-nav,
+.lower-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 0 12px 0 18px;
+}
+
+.lower-nav {
+    margin-top: auto;
+    padding-top: 24px;
+    padding-bottom: 20px;
+}
+
+.upper-nav > div,
+.lower-nav > div {
+    display: flex;
+    align-items: center;
+    min-height: 42px;
+    padding: 5px 8px;
+    border-radius: 8px;
+}
+
+.practice-questions {
+    margin-right: 0;
+    border-radius: 8px;
+    background: hsl(217, 89%, 51%);
+}
+
+.aside nav img {
+    flex: none;
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.upper-nav h4,
+.lower-nav h4 {
+    margin: 0;
+}
+
+.upper-nav h4 > a,
+.lower-nav h4 > a {
+    display: block;
+    padding-left: 10px;
+    color: hsl(215, 25%, 80%);
+    font-size: 15px;
+    font-weight: 650;
+    text-decoration: none;
+}
+
+.upper-nav a:hover,
+.lower-nav a:hover {
+    color: #fff;
+}
+
+.right-side {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+    padding: 10px clamp(16px, 2vw, 32px) 40px;
+}
+
+.right-side > header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding-bottom: 24px;
+}
+
+.search {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    min-width: 0;
+    width: auto;
+    gap: 10px;
+    padding-left: 10px;
+    border-radius: 8px;
+    background: hsl(214, 100%, 97%);
+}
+
+.search:focus-within {
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+.search img,
+.notification-bell,
+.user-profile img {
+    flex: none;
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.search input {
+    flex: 1;
+    min-width: 0;
+    height: 50px;
+    border: 0;
+    border-radius: 8px;
+    outline: none;
+    background: hsl(214, 100%, 97%);
+    color: hsl(215, 20%, 35%);
+    font: inherit;
+}
+
+.search input:focus-visible {
+    outline: 2px solid hsl(217, 89%, 51%);
+    outline-offset: -3px;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+}
+
+.right-side > header > .studymate {
+    display: none;
+}
+
+.right-side > header::after {
+    display: none;
+}
+
+.top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0 0 26px;
+}
+
+.top > img {
+    flex: none;
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+}
+
+.top-text h1 {
+    margin: 0;
+    color: hsl(224, 64%, 22%);
+    font-size: clamp(26px, 3vw, 38px);
+    line-height: 1.2;
+}
+
+.top-text h5 {
+    margin: 4px 0 0;
+    color: hsl(215, 25%, 45%);
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.quiz-section {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.question-container {
+    min-width: 0;
+    margin: 0;
+    padding: 26px clamp(20px, 3vw, 48px) 30px;
+    border: 0;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 8px 26px rgba(15, 23, 49, 0.1);
+}
+
+.question-container > legend {
+    width: 100%;
+    margin-bottom: 16px;
+    padding: 0;
+}
+
+.question-container > legend h3 {
+    margin: 0;
+    color: #111827;
+    font-size: clamp(18px, 1.5vw, 23px);
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.options {
+    padding: 0;
+}
+
+.options > span {
+    display: block;
+    margin-bottom: 8px;
+    color: hsl(215, 25%, 45%);
+}
+
+.options ul {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.options ul li {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 52px;
+    gap: 12px;
+    color: hsl(215, 25%, 45%);
+}
+
+.options label {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 52px;
+    gap: 14px;
+    padding: 10px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 160ms ease;
+}
+
+.options label:hover {
+    background: hsl(214, 100%, 98%);
+}
+
+.options label:focus-within {
+    outline: 2px solid hsl(221, 83%, 53%);
+    outline-offset: 2px;
+}
+
+.options input[type="radio"] {
+    flex: none;
+    width: 20px;
+    height: 20px;
+    accent-color: hsl(221, 83%, 53%);
+}
+
+.bottom-sect {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 18px;
+    border: 1px solid hsl(214, 30%, 92%);
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 5px 18px rgba(15, 23, 49, 0.06);
+}
+
+.button-sect {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.previous,
+.next {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 132px;
+    min-height: 44px;
+    gap: 10px;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font: inherit;
+    font-weight: 650;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.previous {
+    border: 1px solid hsl(221, 83%, 53%);
+    background: #fff;
+    color: hsl(221, 83%, 53%);
+}
+
+.next {
+    border: 1px solid hsl(221, 83%, 53%);
+    background: hsl(221, 83%, 53%);
+    color: #fff;
+}
+
+.left-arrow,
+.right-arrow {
+    font-weight: 700;
+}
+
+.bottom-sect .progress {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.progress-track,
+.progress-fill {
+    height: 12px;
+    border-radius: 100px;
+}
+
+.progress-track {
+    flex: 1;
+    width: auto;
+    background: hsl(214, 100%, 97%);
+}
+
+.progress-fill {
+    width: 100%;
+    background: hsl(221, 83%, 53%);
+}
+
+.progress-number {
+    flex: none;
+    color: hsl(215, 25%, 45%);
+    font-size: 13px;
+}
+
+.result-card {
+    padding: clamp(22px, 4vw, 40px);
+    border: 1px solid hsl(214, 30%, 92%);
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 8px 26px rgba(15, 23, 49, 0.08);
+}
+
+.result-card > p {
+    margin: 0 0 22px;
+    color: hsl(215, 25%, 45%);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.result-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.result-actions a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 10px 16px;
+    border: 1px solid hsl(221, 83%, 53%);
+    border-radius: 8px;
+    background: hsl(221, 83%, 53%);
+    color: #fff;
+    font-weight: 650;
+    text-decoration: none;
+}
+
+.result-actions a.secondary {
+    background: hsl(210, 100%, 96%);
+    color: hsl(221, 83%, 43%);
+}
+
+.result-actions a:hover,
+.previous:hover,
+.next:hover {
+    transform: translateY(-1px);
+}
+
+@media (min-width: 701px) and (max-width: 1000px) {
+    .aside {
+        flex-basis: 220px;
+    }
+
+    .right-side {
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+
+    .question-container {
+        padding-right: 24px;
+        padding-left: 24px;
+    }
+}
+
+@media (max-width: 700px) {
+    body {
+        background: hsl(210, 40%, 98%);
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .aside {
+        display: contents;
+        min-height: 0;
+    }
+
+    .studymate-logo {
+        display: none;
+    }
+
+    .upper-nav {
+        position: fixed;
+        z-index: 20;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 0;
+        padding: 7px 8px calc(7px + env(safe-area-inset-bottom));
+        border-top: 1px solid hsl(214, 30%, 92%);
+        background: #fff;
+        box-shadow: 0 -5px 18px rgba(15, 23, 49, 0.1);
+    }
+
+    .upper-nav > div {
+        display: none;
+        min-width: 0;
+        min-height: 48px;
+        margin: 0;
+        padding: 4px 0;
+        border-radius: 8px;
+        background: transparent;
+    }
+
+    .upper-nav > .dashboard,
+    .upper-nav > .subject,
+    .upper-nav > .study-planner,
+    .upper-nav > .practice-questions,
+    .upper-nav > .profile {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .upper-nav > .resources,
+    .upper-nav > .progress,
+    .lower-nav {
+        display: none;
+    }
+
+    .aside nav img {
+        width: 22px;
+        height: 22px;
+    }
+
+    .upper-nav h4 {
+        max-width: 100%;
+        font-size: 9px;
+        font-weight: 500;
+        line-height: 1.2;
+        text-align: center;
+    }
+
+    .upper-nav h4 > a {
+        display: block;
+        overflow: hidden;
+        max-width: 100%;
+        padding: 4px 1px 0;
+        color: hsl(215, 20%, 55%);
+        font-size: 9px;
+        font-weight: 500;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .upper-nav > .dashboard h4 > a,
+    .upper-nav > .subject h4 > a,
+    .upper-nav > .study-planner h4 > a,
+    .upper-nav > .practice-questions h4 > a,
+    .upper-nav > .profile h4 > a {
+        font-size: 0;
+    }
+
+    .upper-nav > .dashboard h4 > a::after,
+    .upper-nav > .subject h4 > a::after,
+    .upper-nav > .study-planner h4 > a::after,
+    .upper-nav > .practice-questions h4 > a::after,
+    .upper-nav > .profile h4 > a::after {
+        display: block;
+        font-size: 9px;
+    }
+
+    .upper-nav > .dashboard h4 > a::after { content: "Home"; }
+    .upper-nav > .subject h4 > a::after { content: "Subjects"; }
+    .upper-nav > .study-planner h4 > a::after { content: "Planner"; }
+    .upper-nav > .practice-questions h4 > a::after { content: "Practice"; }
+    .upper-nav > .profile h4 > a::after { content: "More"; }
+
+    .upper-nav > .practice-questions {
+        margin: 0;
+        border-radius: 8px;
+        background: hsl(210, 100%, 97%);
+    }
+
+    .upper-nav > .practice-questions h4 > a {
+        color: hsl(217, 89%, 45%);
+        font-weight: 700;
+    }
+
+    .right-side {
+        width: 100%;
+        padding: 0 16px 128px;
+    }
+
+    .right-side > header {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        gap: 10px;
+        min-height: 64px;
+        margin: 0 -16px 18px;
+        padding: 12px 16px;
+        background: hsl(218, 58%, 15%);
+    }
+
+    .right-side > header::before {
+        order: 0;
+        flex: none;
+        width: 32px;
+        height: 32px;
+        border-radius: 8px;
+        background: #fff url("./Images/StudyMate Education Icon.png") center / contain no-repeat;
+        content: "";
+    }
+
+    .right-side > header > .studymate {
+        display: block;
+        order: 1;
+        color: #fff;
+        font-size: 20px;
+        font-weight: 700;
+    }
+
+    .right-side > header > .notification-bell,
+    .right-side > header > .user-profile {
+        display: none;
+    }
+
+    .right-side > header .search {
+        order: 2;
+        flex: 1 0 100%;
+        width: 100%;
+        min-height: 42px;
+        margin-top: 4px;
+        background: #fff;
+    }
+
+    .right-side > header .search img {
+        width: 24px;
+        height: 24px;
+    }
+
+    .right-side > header .search input {
+        height: 42px;
+        background: #fff;
+    }
+
+    .top {
+        align-items: flex-start;
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+
+    .top > img {
+        width: 56px;
+        height: 56px;
+    }
+
+    .top-text h1 {
+        font-size: 21px;
+        overflow-wrap: anywhere;
+    }
+
+    .top-text h5 {
+        font-size: 13px;
+    }
+
+    .question-container {
+        padding: 18px 16px;
+        border: 1px solid hsl(214, 30%, 92%);
+        border-radius: 12px;
+        box-shadow: 0 4px 16px rgba(15, 23, 49, 0.07);
+    }
+
+    .question-container > legend {
+        margin-bottom: 10px;
+    }
+
+    .question-container > legend h3 {
+        font-size: 16px;
+    }
+
+    .options {
+        padding: 0;
+    }
+
+    .options ul {
+        gap: 8px;
+    }
+
+    .options ul li,
+    .options label {
+        min-height: 48px;
+    }
+
+    .options label {
+        padding: 8px 10px;
+        border: 1px solid hsl(214, 30%, 92%);
+        background: #fff;
+    }
+
+    .button-sect {
+        gap: 8px;
+    }
+
+    .previous,
+    .next {
+        flex: 1;
+        min-width: 0;
+        padding: 9px 10px;
+        font-size: 14px;
+    }
+
+    .bottom-sect {
+        padding: 14px;
+    }
+
+    .result-card {
+        padding: 20px 16px;
+    }
+
+    .result-actions {
+        flex-direction: column;
+    }
+
+    .result-actions a {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
